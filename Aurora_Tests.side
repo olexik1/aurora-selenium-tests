@@ -1,0 +1,510 @@
+{
+  "id": "337118d1-c41d-483c-97fa-018bdf0e7457",
+  "version": "2.0",
+  "name": "Aurora_Tests",
+  "url": "https://avrora.ua",
+  "tests": [{
+    "id": "cc4d4a9a-023c-4e13-9248-48ae23f00bff",
+    "name": "TC_IDE_01_Search_Cart_E2E",
+    "commands": [{
+      "id": "fcec3f83-1248-4e42-8a6f-d335f98961b1",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "15371554-41fe-40ee-a6a4-384b6981bcc0",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "550x692",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "06c59863-99c7-40da-b5ed-615fd5aace0f",
+      "comment": "",
+      "command": "click",
+      "target": "id=search_input",
+      "targets": [
+        ["id=search_input", "id"],
+        ["name=q", "name"],
+        ["css=#search_input", "css:finder"],
+        ["xpath=//input[@id='search_input']", "xpath:attributes"],
+        ["xpath=//div[@id='ty-search-block']/form/input[9]", "xpath:idRelative"],
+        ["xpath=//input[9]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9e6b30bf-5607-4e2f-917c-dfd8622c74be",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var el = document.getElementById('search_input'); el.focus(); el.click(); Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(el, 'чашка'); el.dispatchEvent(new Event('input', {bubbles: true})); el.dispatchEvent(new KeyboardEvent('keyup', {key: 'а', bubbles: true}));",
+      "targets": [],
+      "value": "чашка"
+    }, {
+      "id": "69f53119-99ea-4e03-b8bb-993b5a07f4cd",
+      "comment": "",
+      "command": "pause",
+      "target": "2500",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "fbc23c13-15df-4751-87a8-f9f3c88a265c",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.ss__sug-item:nth-child(2) > span",
+      "targets": [
+        ["css=.ss__sug-item:nth-child(2) > span", "css:finder"],
+        ["xpath=//div[@id='mCSB_16_container']/div/div/a[2]/span", "xpath:idRelative"],
+        ["xpath=//a[2]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'чашка новорічна')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "db3564e6-6436-4d7f-bf5c-0e034446ec67",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.ss__sug-item:nth-child(2) > span",
+      "targets": [
+        ["css=.ss__sug-item:nth-child(2) > span", "css:finder"],
+        ["xpath=//div[@id='mCSB_16_container']/div/div/a[2]/span", "xpath:idRelative"],
+        ["xpath=//a[2]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'чашка новорічна')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "d44e8870-53f5-4fed-9fbf-787841c0e04c",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var el = document.querySelector('.ty-grid-list__item-name, .ty-grid-list__image a, a.product-title, [class*=\"product\"] a[href^=\"https://avrora.ua/\"]'); if (el) { el.click(); }",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3eb030bb-7d58-4e49-b214-6def79605a09",
+      "comment": "",
+      "command": "pause",
+      "target": "2500",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d7e0141c-c59f-4e4f-84e6-3ac2f9c0db97",
+      "comment": "",
+      "command": "click",
+      "target": "css=button[id^=\"button_cart_\"]",
+      "targets": [
+        ["id=button_cart_6215", "id"],
+        ["name=dispatch[checkout.add..6215]", "name"],
+        ["css=#button_cart_6215", "css:finder"],
+        ["xpath=//button[@id='button_cart_6215']", "xpath:attributes"],
+        ["xpath=//div[@id='add_to_cart_update_6215']/button", "xpath:idRelative"],
+        ["xpath=//div[2]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8a4e81ed-120f-45ec-9bf1-fd9e5a060f2f",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var btn = document.querySelector('[id^=\"button_cart_\"], .ty-btn__add-to-cart, button[class*=\"buy\"]'); if (btn) { btn.scrollIntoView({block: 'center'}); btn.click(); }",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8199e072-45d2-40fe-9112-7f29a6c071f7",
+      "comment": "",
+      "command": "pause",
+      "target": "2500",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1f554e1f-191a-49c6-95c7-1fb296d863fa",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,510)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a8a73800-1808-4764-b2a5-4b9cdaa2c673",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=+",
+      "targets": [
+        ["linkText=+", "linkText"],
+        ["css=.cm-increase", "css:finder"],
+        ["xpath=//a[contains(text(),'+')]", "xpath:link"],
+        ["xpath=//div[@id='quantity_update_1124436494']/div/a[2]", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/a[2]", "xpath:position"],
+        ["xpath=//a[contains(.,'+')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "68150a54-8371-4506-8173-f8631ab921e7",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.ty-cart-content__product-delete",
+      "targets": [
+        ["css=.ty-cart-content__product-delete", "css:finder"],
+        ["xpath=//td[@id='price_subtotal_update_1124436494']/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://avrora.ua/index.php?dispatch=checkout.delete&cart_id=1124436494&redirect_mode=update')]", "xpath:href"],
+        ["xpath=//td[4]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c1acf46d-3dd3-48b7-8ccf-25ff8c0df6c0",
+      "comment": "",
+      "command": "click",
+      "target": "css=.ty-cart-content__product-delete",
+      "targets": [
+        ["css=.ty-cart-content__product-delete", "css:finder"],
+        ["xpath=//td[@id='price_subtotal_update_1124436494']/div[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://avrora.ua/index.php?dispatch=checkout.delete&cart_id=1124436494&redirect_mode=update')]", "xpath:href"],
+        ["xpath=//td[4]/div[2]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "30f80c28-eb87-43ae-889e-22077fd4afc6",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=#full_cart_content > .ty-no-items",
+      "targets": [
+        ["css=#full_cart_content > .ty-no-items", "css:finder"],
+        ["xpath=//div[@id='full_cart_content']/p", "xpath:idRelative"],
+        ["xpath=//div[13]/div[2]/div/div[2]/p", "xpath:position"]
+      ],
+      "value": "Додавай товарчики з улюбленого\\nмагазину і забирай, коли зручно"
+    }]
+  }, {
+    "id": "0deaaafa-38e0-457c-ad89-33bbb1d20961",
+    "name": "TC_IDE_02_Catalog_Filter_Sort",
+    "commands": [{
+      "id": "64241af1-9bbc-4f88-a694-ae0f7d712d5d",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "dfdeef69-2acf-4805-83b2-0cbeb9505bef",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "550x692",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "881b8af7-7742-464f-b4d3-0cbab3b929a8",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Каталог",
+      "targets": [
+        ["linkText=Каталог", "linkText"],
+        ["css=.link-catalog", "css:finder"],
+        ["xpath=(//a[contains(text(),'Каталог')])[3]", "xpath:link"],
+        ["xpath=//div[@id='tygh_main_container']/div/div[5]/div/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//div[5]/div/ul/li[2]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "579e52d6-b389-4961-bdcf-2cf5dc267379",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Кухня",
+      "targets": [
+        ["linkText=Кухня", "linkText"],
+        ["css=.kitchen > .ty-menu__submenu-item-header > .ty-menu__item-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Кухня')]", "xpath:link"],
+        ["xpath=//ul[@id='vmenu_113']/li[5]/div[3]/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, 'https://avrora.ua/tovari-dlya-kuhni/')])[2]", "xpath:href"],
+        ["xpath=//div[2]/ul/li[5]/div[3]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "db11e4fd-05c4-419b-898b-8cbc240ea261",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Каструлі",
+      "targets": [
+        ["linkText=Каструлі", "linkText"],
+        ["css=.category-items:nth-child(1) li:nth-child(1) > .category-items-name", "css:finder"],
+        ["xpath=(//a[contains(text(),'Каструлі')])[2]", "xpath:link"],
+        ["xpath=//div[@id='tygh_main_container']/div/div[3]/div/div[4]/div/div[2]/ul/li/ul/li/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, 'https://avrora.ua/kastruli/')])[3]", "xpath:href"],
+        ["xpath=//li/ul/li/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7de0aad4-96ac-45f8-a4dd-290567896ea1",
+      "comment": "",
+      "command": "click",
+      "target": "css=.ty-wysiwyg-content > .filter-btn",
+      "targets": [
+        ["css=.ty-wysiwyg-content > .filter-btn", "css:finder"],
+        ["xpath=//div[@id='tygh_main_container']/div/div[3]/div/div[4]/div/div[2]/div/button", "xpath:idRelative"],
+        ["xpath=//div[2]/div/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Фільтр')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "51db0e7b-7ce6-422a-9ec5-9d3003d4ed9b",
+      "comment": "",
+      "command": "click",
+      "target": "css=#ranges_32_64 .slider",
+      "targets": [
+        ["css=#ranges_32_64 .slider", "css:finder"],
+        ["xpath=//ul[@id='ranges_32_64']/li/label/span", "xpath:idRelative"],
+        ["xpath=//div[3]/div/ul/li/ul/li/label/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0713ef7c-a08e-4334-9ed5-1400859b0477",
+      "comment": "",
+      "command": "click",
+      "target": "css=.ty-wysiwyg-content > .filter-btn",
+      "targets": [
+        ["css=.ty-wysiwyg-content > .filter-btn", "css:finder"],
+        ["xpath=//div[@id='tygh_main_container']/div/div[3]/div/div[4]/div/div[2]/div/button", "xpath:idRelative"],
+        ["xpath=//div[2]/div/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Фільтр')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "e041ad6e-4a7d-42e2-a2a4-ab030f7bcf55",
+      "comment": "",
+      "command": "click",
+      "target": "css=#ranges_32_18 > .cm-product-filters-checkbox-container:nth-child(4) .checked",
+      "targets": [
+        ["css=#ranges_32_18 > .cm-product-filters-checkbox-container:nth-child(4) .checked", "css:finder"],
+        ["xpath=//ul[@id='ranges_32_18']/li[4]/label/span/span", "xpath:idRelative"],
+        ["xpath=//li[4]/label/span/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8023db28-0664-4e93-84b4-bc45028a0ecd",
+      "comment": "",
+      "command": "click",
+      "target": "css=#ranges_32_18 > .cm-product-filters-checkbox-container:nth-child(3) .checked",
+      "targets": [
+        ["css=#ranges_32_18 > .cm-product-filters-checkbox-container:nth-child(3) .checked", "css:finder"],
+        ["xpath=//ul[@id='ranges_32_18']/li[3]/label/span/span", "xpath:idRelative"],
+        ["xpath=//li[3]/label/span/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0af50bab-0022-4ebe-99d6-5619f31e6da4",
+      "comment": "",
+      "command": "click",
+      "target": "id=sw_elm_sort_fields",
+      "targets": [
+        ["id=sw_elm_sort_fields", "id"],
+        ["linkText=Від дешевших", "linkText"],
+        ["css=#sw_elm_sort_fields", "css:finder"],
+        ["xpath=//a[contains(text(),'Від дешевших')]", "xpath:link"],
+        ["xpath=//a[@id='sw_elm_sort_fields']", "xpath:attributes"],
+        ["xpath=//div[@id='elm_sort_wrap']/div/div/a", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div[2]/div/div/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Від дешевших')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "2654f02e-918c-4351-9e36-f8d9b1be3f20",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Від дорогих",
+      "targets": [
+        ["linkText=Від дорогих", "linkText"],
+        ["css=#elm_sort_fields > .sort-by-price-desc > .cm-ajax", "css:finder"],
+        ["xpath=//a[contains(text(),'Від дорогих')]", "xpath:link"],
+        ["xpath=//ul[@id='elm_sort_fields']/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://avrora.ua/kastruli/?features_hash=18-1162-2167_64-Y&sort_by=price&sort_order=desc')]", "xpath:href"],
+        ["xpath=//div[2]/div/div[2]/div/div/ul/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Від дорогих')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "085bf7a1-fbf3-4b06-83fb-bb0ddd51e62e",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,162.9499969482422)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d9f53c14-d957-4e6f-aab6-74c4abd12604",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var el = document.querySelector('.ty-grid-list__item-name, .ty-grid-list__image a, [class*=\"product\"] a[href^=\"https://avrora.ua/\"], .gallery-products__items'); if (el) { el.click(); }",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "cb0688fb-4fbc-4573-b298-615c5f6db552",
+      "comment": "",
+      "command": "pause",
+      "target": "2500",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0ee69412-8198-4503-8a4a-91dc06c5b756",
+      "comment": "",
+      "command": "verifyElementPresent",
+      "target": "css=h1",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "5b6a9b1a-9d73-4c46-9c1b-fc88793b4ca8",
+    "name": "TC_IDE_03_NegativeSearch_And_Navigation",
+    "commands": [{
+      "id": "ed263262-feb5-4b3d-9933-951e646ab306",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9e19cec3-e966-467f-a5fa-527451f980c4",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "550x692",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d81b3f47-9bd8-49dc-894f-8aa37ba7862b",
+      "comment": "",
+      "command": "click",
+      "target": "id=search_input",
+      "targets": [
+        ["id=search_input", "id"],
+        ["name=q", "name"],
+        ["css=#search_input", "css:finder"],
+        ["xpath=//input[@id='search_input']", "xpath:attributes"],
+        ["xpath=//div[@id='ty-search-block']/form/input[9]", "xpath:idRelative"],
+        ["xpath=//input[9]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0eab6366-d4e2-491a-bdcc-54a7c8d882b8",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var el = document.getElementById('search_input'); el.focus(); Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(el, 'qwerty99999xyz'); el.dispatchEvent(new Event('input', {bubbles: true})); var btn = el.form && el.form.querySelector('button[type=\"submit\"], button'); if (btn) { btn.click(); } else if (el.form) { el.form.submit(); }",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "23691b7b-7593-4e48-bdc9-f8b8c983aa54",
+      "comment": "",
+      "command": "pause",
+      "target": "2500",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "26a14d9d-0a2d-4f26-9d6f-4f3baccd0257",
+      "comment": "",
+      "command": "verifyElementPresent",
+      "target": "css=.not-found-search, .ty-no-items, h1",
+      "targets": [
+        ["css=.not-found-search > p", "css:finder"],
+        ["xpath=//div[@id='products_search_12']/div/p", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/p", "xpath:position"],
+        ["xpath=//p[contains(.,'По вашому запиту нічого не знайдено. Уточніть ваш запит')]", "xpath:innerText"]
+      ],
+      "value": "По вашому запиту нічого не знайдено. Уточніть ваш запит"
+    }, {
+      "id": "3f736525-3fae-4ca5-98fd-09fc4e04e10a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.top-logo a",
+      "targets": [
+        ["css=.top-logo a", "css:finder"],
+        ["xpath=//div[@id='tygh_main_container']/div/div[2]/div/div/div/div/div/div/div/div/div/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://avrora.ua/')]", "xpath:href"],
+        ["xpath=//div/div/div/div/div/div/div/div/div/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "45247df5-7e5d-4168-94b2-f5be14b001b9",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Більше",
+      "targets": [
+        ["linkText=Більше", "linkText"],
+        ["css=.link-more", "css:finder"],
+        ["xpath=(//a[contains(text(),'Більше')])[2]", "xpath:link"],
+        ["xpath=//div[@id='tygh_main_container']/div/div[5]/div/ul/li[5]/a", "xpath:idRelative"],
+        ["xpath=//div[5]/div/ul/li[5]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9e8fdaed-522e-40a4-92c7-4204fa2cddbe",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Мої замовлення",
+      "targets": [
+        ["linkText=Мої замовлення", "linkText"],
+        ["css=.cl-my_orders > .ty-text-links__a", "css:finder"],
+        ["xpath=//a[contains(text(),'Мої замовлення')]", "xpath:link"],
+        ["xpath=//ul[@id='text_links_975']/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://avrora.ua/orders/')]", "xpath:href"],
+        ["xpath=//div[3]/ul/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Мої замовлення')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ee54862a-d866-44a2-bdce-a204fc6e9eb5",
+      "comment": "",
+      "command": "pause",
+      "target": "2500",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "52c4a93b-551a-4858-9799-3d4e510cffc7",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Більше",
+      "targets": [
+        ["linkText=Більше", "linkText"],
+        ["css=.link-more", "css:finder"],
+        ["xpath=(//a[contains(text(),'Більше')])[2]", "xpath:link"],
+        ["xpath=//div[@id='tygh_main_container']/div/div[5]/div/ul/li[5]/a", "xpath:idRelative"],
+        ["xpath=//div[5]/div/ul/li[5]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2af2e652-b782-4b87-ace1-d728587099f0",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Список бажань",
+      "targets": [
+        ["linkText=Список бажань", "linkText"],
+        ["css=.cl-my_wishlist:nth-child(3) > .ty-text-links__a", "css:finder"],
+        ["xpath=(//a[contains(text(),'Список бажань')])[2]", "xpath:link"],
+        ["xpath=//ul[@id='text_links_975']/li[3]/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, 'https://avrora.ua/wishlist/')])[3]", "xpath:href"],
+        ["xpath=//div[3]/ul/li[3]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8b729aec-4ef7-48b6-8a56-7008b92d9917",
+      "comment": "",
+      "command": "pause",
+      "target": "2500",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9eb50fa5-108f-484a-a4d3-a267946d835d",
+      "comment": "",
+      "command": "verifyElementPresent",
+      "target": "css=h1, .ty-mainbox-simple-title, .ty-mainbox-title",
+      "targets": [
+        ["css=.ty-mainbox-simple-title", "css:finder"],
+        ["xpath=//div[@id='tygh_main_container']/div/div[3]/div/div/div[2]/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[4]/div/div[3]/div/div/div[2]/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "6b4ddee6-a3a1-4a55-a2b5-5cd1bcbcd361",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://avrora.ua/"],
+  "plugins": []
+}
